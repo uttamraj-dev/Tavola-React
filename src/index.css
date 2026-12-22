@@ -1,0 +1,248 @@
+@import "tailwindcss";
+@layer base {
+  dialog {
+    margin: auto;
+  }
+  button,
+  a {
+    color: inherit;
+  }
+  @font-face {
+    font-family: DM;
+    src: url(/DM.ttf);
+  }
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    font:
+      16px DM,
+      Arial;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  header,
+  footer {
+    padding: 22px 6%;
+  }
+  footer {
+    border-top: 1px solid #8885;
+    font-size: 13px;
+  }
+  nav {
+    gap: 3vw;
+    font-size: 14px;
+  }
+  a,
+  button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    text-decoration: none;
+    border: 0;
+    background: none;
+    padding: 0;
+  }
+  nav a:hover,
+  nav button:hover {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    padding: 15px 25px;
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 40px;
+    font: bold 14px DM;
+    transition: 0.2s;
+  }
+  .btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  h1,
+  h2,
+  h3 {
+    font: normal 8vw/0.99 Georgia;
+    letter-spacing: -0.055em;
+  }
+  h2 {
+    font-size: clamp(42px, 5vw, 90px);
+  }
+  h3 {
+    font-size: 30px;
+  }
+  p {
+    line-height: 1.6;
+    max-width: 430px;
+    margin: 24px 0;
+  }
+  small {
+    font: bold 11px DM;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  section {
+    padding: 6vw 6%;
+  }
+  article p {
+    font-size: 14px;
+    margin: 10px 0;
+  }
+  article button {
+    border-bottom: 1px solid;
+    padding: 6px 0;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  dialog {
+    background: var(--paper);
+    color: var(--ink);
+    width: min(440px, 94%);
+    padding: 32px;
+    border: 0;
+    border-radius: 20px;
+  }
+  dialog::backdrop {
+    background: #12121099;
+    backdrop-filter: blur(6px);
+  }
+  dialog h3 {
+    margin: 16px 0 22px;
+  }
+  .close {
+    float: right;
+    font-size: 25px;
+  }
+  label {
+    display: block;
+    font-size: 14px;
+    margin: 14px 0;
+  }
+  input,
+  select {
+    display: block;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    background: white;
+    color: black;
+    font: 16px DM;
+    margin-top: 5px;
+    border: 1px solid #bbb;
+  }
+  dialog .btn {
+    width: 100%;
+    margin: 14px 0;
+  }
+  dialog p {
+    font-size: 14px;
+  }
+  .logo {
+    font: bold 34px Georgia;
+    letter-spacing: -2px;
+  }
+
+  body {
+    --paper: #faf0d9;
+    --ink: #792512;
+  }
+  header {
+    border-bottom: 1px solid #79251244;
+  }
+  .logo {
+    font-size: 38px;
+    font-style: italic;
+  }
+  .btn {
+    border-radius: 4px;
+  }
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 4vw 6% 5vw;
+    gap: 4vw;
+    text-align: center;
+  }
+  main img {
+    width: 100%;
+    border-radius: 50% 50% 5px 5px;
+    outline: 1px solid;
+    outline-offset: 7px;
+  }
+  main p {
+    margin: 24px auto;
+  }
+  h1 {
+    margin: 24px 0;
+    font-size: 7.3vw;
+  }
+  main a {
+    display: inline-block;
+    margin: 12px;
+    border-bottom: 1px solid;
+    padding: 5px;
+  }
+  section {
+    background: #531e14;
+    color: var(--paper);
+  }
+  article img {
+    border-radius: 50%;
+  }
+  article {
+    text-align: center;
+  }
+  section h2 {
+    text-align: center;
+  }
+  article h3 {
+    font-size: 26px;
+  }
+  @media (max-width: 850px) {
+    main {
+      grid-template-columns: 1fr;
+      padding: 50px 7%;
+      gap: 34px;
+    }
+    main img {
+      max-width: 480px;
+      margin: auto;
+    }
+    h1 {
+      font-size: 14vw;
+    }
+  }
+
+  @media (max-width: 850px) {
+    section {
+      padding: 54px 6%;
+    }
+    header .btn {
+      padding: 12px 17px;
+    }
+    footer {
+      flex-wrap: wrap;
+    }
+    h1 {
+      font-size: 15vw;
+    }
+  }
+  @media (max-width: 530px) {
+  }
+}
